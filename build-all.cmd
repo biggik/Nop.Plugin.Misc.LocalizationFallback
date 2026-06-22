@@ -1,0 +1,5 @@
+@echo off
+cls
+set sln_file=Nop.Plugin.Misc.LocalizationFallback
+
+..\nopPackager\dist\nopPackager.exe c:\development\Status\nopCommerce-Plugins\%sln_file%

@@ -1,0 +1,16 @@
+<Solution>
+  <Project Path="Nop.Plugin.Misc.LocalizationFallback/Nop.Plugin.Misc.LocalizationFallback.csproj" />
+  <Folder Name="nopCommerce">
+    <Project Path="n:/nopCommerce 4.90/Libraries/Nop.Core/Nop.Core.csproj" />
+    <Project Path="n:/nopCommerce 4.90/Libraries/Nop.Data/Nop.Data.csproj" />
+    <Project Path="n:/nopCommerce 4.90/Libraries/Nop.Services/Nop.Services.csproj" />
+    <Project Path="n:/nopCommerce 4.90/Presentation/Nop.Web.Framework/Nop.Web.Framework.csproj" />
+  </Folder>
+  <Folder Name="Solution Items">
+    <File Path="../build-all.cmd" />
+    <File Path="../build-version.cmd" />
+    <File Path="../BuildHelper/BuildHelper.bat" />
+    <File Path="../Directory.Build.props" />
+    <File Path="../skip-folders-in-build.txt" />
+  </Folder>
+</Solution>
